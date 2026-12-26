@@ -1,8 +1,9 @@
 # Brain
 
-Brain reads your Obsidian vault and turns it into a map of the people, ideas and
-questions in your notes: what you've been thinking about, how things connect, and
-answers to questions about your own notes. It also lets you dictate anywhere on your
+Brain reads the folder with your notes (Markdown and text files, and the PDFs and Word
+documents in it) and turns it into a map of the people, ideas and questions in them: what
+you've been thinking about, how things connect, and answers to questions about your own
+notes. It also lets you dictate anywhere on your
 computer.
 
 Brain keeps everything it builds on your computer. To read your notes it sends their
@@ -12,7 +13,8 @@ costs money.
 This repository holds release files only: installers and the update files the app
 checks. Every update is signed, and Brain refuses any file whose signature doesn't match.
 
-You need an Obsidian vault and an OpenAI API key with a little credit
+You need a folder of notes (an Obsidian vault works as it is, but you don't need Obsidian)
+and an OpenAI API key with a little credit
 ([platform.openai.com](https://platform.openai.com) → API keys; credit under Billing).
 Building Brain reads every note once; Brain shows what that will cost before it starts.
 
@@ -26,7 +28,7 @@ Building Brain reads every note once; Brain shows what that will cost before it 
    Not sure? Settings → System → About → *System type* says "x64-based" or "ARM-based".
 2. Run it. Windows may say **"Windows protected your PC"** because Brain isn't signed
    by a known publisher yet: click **More info**, then **Run anyway**.
-3. Brain opens and asks a few questions: where your vault is, your OpenAI API key, your
+3. Brain opens and asks a few questions: which folder has your notes, your OpenAI API key, your
    name and the key you'll hold to dictate.
 
 ## Install on a Mac (Apple silicon: M1, M2, M3, M4; macOS 13 or later)
@@ -44,7 +46,7 @@ Building Brain reads every note once; Brain shows what that will cost before it 
      **Open**, then **Open** again.
 
    You only do this once.
-3. Brain opens and asks a few questions: where your vault is, your OpenAI API key, your
+3. Brain opens and asks a few questions: which folder has your notes, your OpenAI API key, your
    name and the key you'll hold to dictate (Right Option ⌥ by default).
 4. For dictation, Brain asks for two permissions, with buttons that open the right place:
    **Accessibility** (to notice your dictation key and paste what you said) and the
